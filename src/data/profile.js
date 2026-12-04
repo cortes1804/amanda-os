@@ -9,6 +9,8 @@ export const profile = {
   specialties: ['Java', 'Backend', 'Sistemas Corporativos', 'IA aplicada ao desenvolvimento'],
   location: 'Blumenau · SC',
   since: 2017,
+  // Confirmado pela Amanda em 2026-12-04. Para ocultar, defina como null.
+  availability: 'Disponível para novas oportunidades',
 
   about: [
     'Sou desenvolvedora de software com experiência desde 2017, atuando em sistemas corporativos — ERP, gestão fiscal, financeira e contábil — além de aplicações web e mobile.',

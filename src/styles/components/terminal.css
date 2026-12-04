@@ -297,3 +297,7 @@
     height: clamp(400px, 46vh, 500px);
   }
 }
+
+.sysinfo__status {
+  margin-top: var(--space-3);
+}

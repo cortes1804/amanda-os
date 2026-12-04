@@ -38,7 +38,8 @@ export function createCommands(ctx) {
         h('strong', { class: 't-strong' }, profile.name),
         profile.role,
         muted(profile.specialties.join(' · ')),
-      ],
+        profile.availability ? h('span', { class: 't-ok' }, `● ${profile.availability}`) : null,
+      ].filter(Boolean),
     },
 
     ls: {

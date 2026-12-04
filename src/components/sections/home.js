@@ -15,6 +15,7 @@ export function renderHome({ navigate }) {
       { class: 'sysinfo__head' },
       h('p', { id: 'sysinfo-title', class: 'sysinfo__title' }, 'Amanda OS', h('span', { class: 'cursor', 'aria-hidden': 'true' }, '_')),
       h('p', { class: 'sysinfo__sub' }, 'Portfólio profissional'),
+      profile.availability ? h('p', { class: 'status status--active sysinfo__status' }, profile.availability) : null,
     ),
     h(
       'dl',
