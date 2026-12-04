@@ -90,10 +90,6 @@
   box-shadow: 0 0 0 4px rgb(139 92 246 / 0.15), 0 0 14px var(--accent-glow);
 }
 
-.timeline__item:first-child .timeline__dot {
-  background: var(--accent);
-}
-
 .job {
   padding: var(--space-5);
   border: 1px solid var(--border);
