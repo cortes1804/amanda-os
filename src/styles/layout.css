@@ -1,0 +1,93 @@
+/* ---------- Estrutura geral ---------- */
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-7);
+  width: 100%;
+  max-width: calc(var(--content-max) + 2 * var(--space-6));
+  margin-inline: auto;
+  padding: var(--space-6) var(--space-4) var(--space-6);
+}
+
+.main:focus {
+  outline: none;
+}
+
+.section {
+  scroll-margin-top: calc(var(--topbar-h) + var(--space-4));
+}
+
+@media (min-width: 900px) {
+  .app {
+    padding-left: var(--sidebar-w);
+  }
+
+  .main {
+    padding: var(--space-7) var(--space-6) var(--space-6);
+    gap: var(--space-8);
+  }
+
+  .section {
+    scroll-margin-top: var(--space-6);
+  }
+}
+
+/* ---------- Animações de entrada ---------- */
+
+.is-ready .reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 600ms var(--ease),
+    transform 600ms var(--ease);
+  transition-delay: calc(var(--i, 0) * 70ms);
+}
+
+.is-ready .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.stagger {
+  animation: rise 600ms var(--ease) both;
+  animation-delay: calc(120ms + var(--i, 0) * 110ms);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .is-ready .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------- Rodapé ---------- */
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-5);
+  padding: var(--space-5) var(--space-1) 0;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+}
+
+.footer a {
+  color: var(--text-soft);
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 3px;
+}
+
+.footer a:hover {
+  color: var(--accent-soft);
+}

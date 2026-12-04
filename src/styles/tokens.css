@@ -1,0 +1,65 @@
+:root {
+  /* Superfícies */
+  --bg: #08070f;
+  --bg-soft: #0e0b19;
+  --surface: rgb(18 14 32 / 0.72);
+  --surface-strong: rgb(22 17 40 / 0.9);
+  --surface-hover: rgb(34 26 60 / 0.75);
+
+  /* Bordas */
+  --border: rgb(167 139 250 / 0.14);
+  --border-strong: rgb(167 139 250 / 0.32);
+
+  /* Texto (contraste AA sobre --bg) */
+  --text: #ece9f7;
+  --text-soft: #c9c3e0;
+  --text-muted: #9c96b8;
+
+  /* Acento roxo/violeta */
+  --accent: #a78bfa;
+  --accent-strong: #8b5cf6;
+  --accent-soft: #c4b5fd;
+  --accent-bg: rgb(139 92 246 / 0.1);
+  --accent-glow: rgb(139 92 246 / 0.45);
+  --ok: #86efac;
+  --error: #fca5a5;
+  --warn: #fcd34d;
+
+  /* Tipografia */
+  --font-sans: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+  --fs-xs: 0.8125rem;   /* 13px */
+  --fs-sm: 0.875rem;    /* 14px */
+  --fs-base: 1rem;      /* 16px */
+  --fs-md: 1.125rem;    /* 18px */
+  --fs-lg: clamp(1.375rem, 1.1rem + 1vw, 1.75rem);
+  --fs-xl: clamp(1.75rem, 1.2rem + 2.2vw, 2.5rem);
+  --fs-hero: clamp(2rem, 1.2rem + 3.6vw, 3.5rem);
+
+  /* Espaçamento */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+
+  /* Forma e profundidade */
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 18px;
+  --shadow: 0 24px 60px -24px rgb(0 0 0 / 0.8), 0 0 0 1px rgb(0 0 0 / 0.35);
+  --glow: 0 0 0 1px var(--border-strong), 0 0 24px -6px var(--accent-glow);
+
+  /* Layout */
+  --sidebar-w: 96px;
+  --topbar-h: 112px;
+  --content-max: 1120px;
+
+  /* Movimento */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 220ms;
+}
