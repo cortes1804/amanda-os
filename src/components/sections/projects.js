@@ -20,7 +20,9 @@ function projectCard(project) {
     h(
       'div',
       { class: 'project-card__actions' },
-      externalLink(project.repo, { class: 'btn btn--ghost' }, icon('github', { size: 18 }), 'Código no GitHub'),
+      project.repo
+        ? externalLink(project.repo, { class: 'btn btn--ghost' }, icon('github', { size: 18 }), 'Código no GitHub')
+        : h('p', { class: 'project-card__private' }, 'Repositório privado'),
     ),
   );
 }

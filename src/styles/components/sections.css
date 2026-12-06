@@ -234,7 +234,7 @@
 
 @media (min-width: 860px) {
   .projects {
-    grid-template-columns: 1.4fr 1fr;
+    grid-template-columns: 1fr 1fr;
   }
 }
 
@@ -285,6 +285,12 @@
   font-family: var(--font-mono);
   font-size: var(--fs-sm);
   color: var(--ok);
+}
+
+.project-card__private {
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
 }
 
 .project-card__actions {

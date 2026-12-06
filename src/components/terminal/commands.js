@@ -87,12 +87,14 @@ export function createCommands(ctx) {
     },
 
     projects: {
-      description: 'projetos públicos',
+      description: 'projetos',
       run: () => {
         ctx.navigate('projects');
         return [
           navigated('projects'),
-          ...projects.map((p) => row(p.name, externalLink(p.repo, { class: 't-link' }, p.repo.replace('https://', '')))),
+          ...projects.map((p) =>
+            row(p.name, p.repo ? externalLink(p.repo, { class: 't-link' }, p.repo.replace('https://', '')) : 'repositório privado'),
+          ),
         ];
       },
     },
